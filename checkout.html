@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - Cirel Eletro</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+    <!-- Header Simplificado -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo-section">
+                <a href="index.html" class="logo">
+                    <span class="cirel">cirel</span><span class="eletro">ELETRO</span>
+                </a>
+            </div>
+            <div class="header-contact">
+                <a href="tel:+558130000000" class="contact-btn">📞 (81) 3000-0000</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="checkout-container">
+        <div class="checkout-header">
+            <h1>Finalizar Compra</h1>
+            <p>Complete os dados abaixo para finalizar seu pedido</p>
+            
+            <div class="checkout-steps">
+                <div class="checkout-step active">
+                    <div class="step-number">1</div>
+                    <span>Dados</span>
+                </div>
+                <div class="checkout-step">
+                    <div class="step-number">2</div>
+                    <span>Entrega</span>
+                </div>
+                <div class="checkout-step">
+                    <div class="step-number">3</div>
+                    <span>Confirmação</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="checkout-grid" id="checkoutGrid">
+            <div class="checkout-form">
+                <form id="checkoutForm">
+                    <!-- Dados Pessoais -->
+                    <div class="form-section">
+                        <h3>👤 Dados Pessoais</h3>
+                        <div class="form-row">
+                            <div class="form-group required">
+                                <label for="fullName">Nome Completo</label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Seu nome completo">
+                            </div>
+                            <div class="form-group required">
+                                <label for="cpf">CPF</label>
+                                <input type="text" id="cpf" name="cpf" required placeholder="000.000.000-00" maxlength="14">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group required">
+                                <label for="phone">Telefone/WhatsApp</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="(00) 00000-0000">
+                            </div>
+                            <div class="form-group required">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" required placeholder="[email protected]">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Endereço de Entrega -->
+                    <div class="form-section">
+                        <h3>📍 Endereço de Entrega</h3>
+                        <div class="form-row">
+                            <div class="form-group required">
+                                <label for="cep">CEP</label>
+                                <input type="text" id="cep" name="cep" required placeholder="00000-000" maxlength="9">
+                            </div>
+                            <div class="form-group required">
+                                <label for="street">Rua/Avenida</label>
+                                <input type="text" id="street" name="street" required placeholder="Nome da rua">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group required">
+                                <label for="number">Número</label>
+                                <input type="text" id="number" name="number" required placeholder="123">
+                            </div>
+                            <div class="form-group">
+                                <label for="complement">Complemento</label>
+                                <input type="text" id="complement" name="complement" placeholder="Apto, bloco, etc.">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group required">
+                                <label for="neighborhood">Bairro</label>
+                                <input type="text" id="neighborhood" name="neighborhood" required placeholder="Nome do bairro">
+                            </div>
+                            <div class="form-group required">
+                                <label for="city">Cidade</label>
+                                <input type="text" id="city" name="city" required placeholder="Nome da cidade">
+                            </div>
+                        </div>
+                        <div class="form-group required">
+                            <label for="state">Estado</label>
+                            <select id="state" name="state" required>
+                                <option value="">Selecione...</option>
+                                <option value="AC">Acre</option>
+                                <option value="AL">Alagoas</option>
+                                <option value="AP">Amapá</option>
+                                <option value="AM">Amazonas</option>
+                                <option value="BA">Bahia</option>
+                                <option value="CE">Ceará</option>
+                                <option value="DF">Distrito Federal</option>
+                                <option value="ES">Espírito Santo</option>
+                                <option value="GO">Goiás</option>
+                                <option value="MA">Maranhão</option>
+                                <option value="MT">Mato Grosso</option>
+                                <option value="MS">Mato Grosso do Sul</option>
+                                <option value="MG">Minas Gerais</option>
+                                <option value="PA">Pará</option>
+                                <option value="PB">Paraíba</option>
+                                <option value="PR">Paraná</option>
+                                <option value="PE" selected>Pernambuco</option>
+                                <option value="PI">Piauí</option>
+                                <option value="RJ">Rio de Janeiro</option>
+                                <option value="RN">Rio Grande do Norte</option>
+                                <option value="RS">Rio Grande do Sul</option>
+                                <option value="RO">Rondônia</option>
+                                <option value="RR">Roraima</option>
+                                <option value="SC">Santa Catarina</option>
+                                <option value="SP">São Paulo</option>
+                                <option value="SE">Sergipe</option>
+                                <option value="TO">Tocantins</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Observações -->
+                    <div class="form-section">
+                        <h3>📝 Observações</h3>
+                        <div class="form-group">
+                            <label for="notes">Alguma observação sobre a entrega?</label>
+                            <textarea id="notes" name="notes" placeholder="Ex: Preferência de horário, ponto de referência, etc."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="checkout-actions">
+                        <button type="button" class="btn-back" onclick="window.location.href='index.html'">
+                            ← Voltar ao Catálogo
+                        </button>
+                        <button type="submit" class="btn-submit">
+                            Confirmar Pedido →
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Resumo do Pedido -->
+            <div class="order-summary">
+                <h3 class="summary-title">📦 Resumo do Pedido</h3>
+                
+                <div class="summary-items" id="summaryItems">
+                    <!-- Itens serão carregados via JavaScript -->
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <!-- Opções de Entrega -->
+                <div class="shipping-options">
+                    <h4 style="font-size: 14px; margin-bottom: 15px; color: #1f2937;">🚚 Forma de Entrega</h4>
+                    <label class="shipping-option">
+                        <input type="radio" name="shipping" value="retirada" checked>
+                        <div class="shipping-option-info">
+                            <div class="shipping-option-name">Retirada em Barboza</div>
+                            <div class="shipping-option-time">Disponível imediatamente</div>
+                        </div>
+                        <div class="shipping-option-price">Grátis</div>
+                    </label>
+                    <label class="shipping-option">
+                        <input type="radio" name="shipping" value="entrega">
+                        <div class="shipping-option-info">
+                            <div class="shipping-option-name">Entrega Local</div>
+                            <div class="shipping-option-time">2-3 dias úteis</div>
+                        </div>
+                        <div class="shipping-option-price" id="shippingPrice">A calcular</div>
+                    </label>
+                </div>
+
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span class="summary-value" id="subtotal">R$ 0,00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Frete:</span>
+                    <span class="summary-value" id="shippingCost">Grátis</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total:</span>
+                    <span class="summary-value" id="totalAmount">R$ 0,00</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mensagem de Sucesso (oculta) -->
+        <div class="success-message" id="successMessage">
+            <div class="success-icon">✅</div>
+            <h2>Pedido Realizado com Sucesso!</h2>
+            <p>Obrigado por escolher a Cirel Eletro!</p>
+            
+            <div class="order-number">
+                <p>Número do Pedido:</p>
+                <strong id="orderNumber">#00000</strong>
+            </div>
+
+            <p>Entraremos em contato pelo WhatsApp <strong id="confirmPhone"></strong> para confirmar os detalhes e forma de pagamento.</p>
+            
+            <p style="margin-top: 20px;">
+                <a href="index.html" class="btn-submit">Voltar ao Catálogo</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cirel Eletro. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/checkout.js"></script>
+</body>
+</html>
